@@ -1,6 +1,6 @@
 <h1 align="center">Daniel Gomes Lipkin</h1>
-<p align="center"><b>Engenheiro de Software · Python · React · AWS</b><br>
-Rio de Janeiro, Brasil · disponível para remoto</p>
+<p align="center"><b>Engenheiro de Software</b><br>
+Rio de Janeiro, Brasil</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/daniel-gomes-lipkin-2a94741ab/"><img src="https://skillicons.dev/icons?i=linkedin" height="36" alt="LinkedIn"></a>
@@ -10,23 +10,7 @@ Rio de Janeiro, Brasil · disponível para remoto</p>
 
 ---
 
-## Sobre mim
-
-Engenheiro de software full stack em um SaaS B2B de IA clínica para hospitais (Medhy): estágio de dez/2025 a mai/2026 e PJ desde jun/2026. Trabalho do banco à tela: APIs em Python/FastAPI, extensão Chrome em React/TypeScript, infraestrutura AWS com Terraform e CDK, LLMs em produção e integrações com prontuários e parceiros de saúde.
-
-Bacharel em Engenharia de Software pelo Instituto Infnet (2026). Uso agentic coding para tocar várias tarefas em paralelo, sempre com revisão humana do código.
-
-🇧🇷 Português nativo · 🇺🇸 Inglês C2 · 🇪🇸 Espanhol B1
-
-## Destaques
-
-- ☁️ **Migrei a camada de IA de uma VM GCP para AWS Lambda** com Terraform modular, em 3 ambientes isolados (dev, stag, prod).
-- 🔐 **Remodelei as entidades para múltiplas instituições** com identificadores cifrados por AWS KMS e HMAC, e escrevi a migração aplicada em produção.
-- 🔁 **Projetei a transcrição resiliente a falhas**: chunks em IndexedDB, upload direto ao S3, lease distribuído em MongoDB e retry agendado por EventBridge.
-- 💊 **Reescrevi a integração de prescrição eletrônica (Mevo)**, com webhooks idempotentes em API Gateway, SQS FIFO com DLQ e Lambda.
-- 🤖 **Opero LLMs em produção** (OpenAI e Groq): troquei modelos por custo e latência e criei um ambiente de teste de prompts sem deploy.
-- 🧪 **Junto com o time, levei o backend de zero testes** a suítes unitária (pytest + CI) e E2E (Playwright).
-- 🛒 **Como freelancer, automatizei o cadastro de um e-commerce** com mais de 50 ferramentas; o catálogo foi de ~500 para 1.283 SKUs.
+🇧🇷 · 🇺🇸 · 🇪🇸
 
 ## Stack
 
@@ -63,5 +47,3 @@ Bacharel em Engenharia de Software pelo Instituto Infnet (2026). Uso agentic cod
 | [Old-God-Toe](https://github.com/Bagelboi/Old-God-Toe) | Jogo da velha 3D em Godot/C# com temática oculta |
 
 ---
-
-<p align="center"><sub>🎸 Trilha sonora oficial: Aerosmith, “Make It”</sub></p>
