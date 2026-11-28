@@ -5,8 +5,18 @@ Rio de Janeiro, Brasil</p>
 <p align="center">
   <a href="https://www.linkedin.com/in/daniel-gomes-lipkin-2a94741ab/"><img src="https://skillicons.dev/icons?i=linkedin" height="36" alt="LinkedIn"></a>
   &nbsp;
-  <a href="https://github.com/Bagelboi/Infnet-Projetos"><img src="https://skillicons.dev/icons?i=github" height="36" alt="Portfólio acadêmico"></a>
 </p>
+
+## Olá, mundo!
+
+Minha trajetória em tecnologia começou de forma autodidata, antes mesmo de iniciar minha formação na área. Comecei minha graduação em Ciências Matemáticas da Terra na UFRJ, mas, ao longo do caminho, percebi que meu interesse estava cada vez mais voltado para computação. Decidi então mudar de direção e construir minha carreira profissional em desenvolvimento de software se formando em Engenharia de Software na Infnet.<br><br>
+
+Desde então, venho trabalhando no desenvolvimento de soluções, automação de processos e ferramentas para resolver problemas reais de negócio. Minha experiência inclui desenvolvimento de software, integração de sistemas, manipulação de dados e construção de soluções utilizando diferentes tecnologias e linguagens.<br><br>
+
+Fora da tecnologia, tenho interesses em desenho, teatro e escrita criativa, que continuam sendo formas importantes de explorar minha criatividade.<br><br>
+
+I'm also well versed in English and its many accents. Hit me up 🇺🇸!
+  
 
 ## Stack
 
