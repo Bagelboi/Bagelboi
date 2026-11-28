@@ -8,10 +8,6 @@ Rio de Janeiro, Brasil</p>
   <a href="https://github.com/Bagelboi/Infnet-Projetos"><img src="https://skillicons.dev/icons?i=github" height="36" alt="Portfólio acadêmico"></a>
 </p>
 
----
-
-🇧🇷 · 🇺🇸 · 🇪🇸
-
 ## Stack
 
 **Linguagens**<br>
