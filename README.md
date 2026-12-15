@@ -46,7 +46,6 @@ I'm also well versed in English and its many accents. Hit me up 🇺🇸!
 | Projeto | O que é |
 |---|---|
 | [Infnet-Projetos](https://github.com/Bagelboi/Infnet-Projetos) | Portfólio da graduação: microsserviços Spring, DDD, Kubernetes, Android, .NET e machine learning |
-| [devops2026-ufoTracker](https://github.com/Bagelboi/devops2026-ufoTracker) | API Spring Boot 3.5 + PostgreSQL + Redis, com Docker multi-stage, Kubernetes e 5 workflows de GitHub Actions |
 | [WebscraperFunko](https://github.com/Bagelboi/WebscraperFunko) | Monitor de preços e catálogo de colecionáveis com Playwright, fuzzy matching e relatórios em Excel |
 | [unhookedapp](https://github.com/Bagelboi/unhookedapp) | App Android em Kotlin + Firebase publicado na Play Store |
 | [SoloAcademy](https://github.com/Bagelboi/SoloAcademy) | Mod em C++ (em andamento) do Jedi Academy: jogar como protagonista estilo Han Solo, sem poderes Jedi |
